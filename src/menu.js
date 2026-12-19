@@ -478,7 +478,7 @@ export class Menu {
         '<p class="dim">Creator · Developer</p>' +
         "</div>" +
         '<div class="developerFooter">' +
-        "<p>Built around the joy of the open road.</p>" +
+        "<p>A world shaped by the road ahead.</p>" +
         '<p class="dim">VÉLORA © LAXON</p>' +
         "</div>" +
         "</div>";
