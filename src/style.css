@@ -1963,10 +1963,16 @@ kbd {
   font-size: 9px;
   letter-spacing: 0.18em;
   opacity: 0.75;
+  padding-left: 6px;
+}
+
+.brand-by span {
+  position: relative;
+  top: 2px; /* higher = further down */
 }
 
 .laxon-logo {
-  height: 12px; /* lower = smaller */
+  height: 10px; /* lower = smaller */
   width: auto;
   max-width: 82px;
   object-fit: contain;
