@@ -1,4 +1,4 @@
-"""STRADA | I ponti del Passo Sera
+"""VÉLORA | I ponti del Passo Sera
 Original road engineering and architecture in Blender. All dimensions in metres.
 
 Build with the project Python environment, then headless Blender:
@@ -1732,7 +1732,7 @@ def run():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.preferences.filepaths.save_version=0
     scene=bpy.context.scene
-    scene.name='STRADA • The eleven crossings'
+    scene.name='VÉLORA • The eleven crossings'
     scene.unit_settings.system='METRIC'
     scene.render.threads_mode='FIXED'
     scene.render.threads=2

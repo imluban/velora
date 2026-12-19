@@ -1,4 +1,4 @@
-"""STRADA / Segnali. Six families of die-formed reflective road signs.
+"""VÉLORA / Segnali. Six families of die-formed reflective road signs.
 Run with Blender 5.2 in background, using factory defaults and one thread.
 Builds editable sheet metal, mounting clamps and posts, then exports local
 meshes for use by the browser's synchronous road worker. No camera or render.

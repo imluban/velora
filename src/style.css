@@ -156,6 +156,19 @@ svg {
   width: 100%;
   height: auto;
 }
+/* VÉLORA wordmark on the loading screen (text, left-aligned with the route line) */
+#load .brand.veloraBrand {
+  width: auto;
+  align-items: flex-start;
+  font-size: clamp(34px, min(5.2vw, 9vh), 84px);
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  line-height: 1;
+  color: #f3eee4;
+  text-shadow: 0 2px 18px #0008;
+  text-align: left;
+  white-space: nowrap;
+}
 #load .routeName {
   letter-spacing: 0.427em;
   text-transform: uppercase;
@@ -1922,9 +1935,7 @@ kbd {
   margin-top: clamp(30px, 6vh, 60px);
 }
 
-.brand {
-  display: flex;
-  flex-direction: column;
+.panel .brand {
   align-items: flex-start;
   gap: 6px;
 }
@@ -1947,8 +1958,9 @@ kbd {
 }
 
 .laxon-logo {
-  width: 52px;
   height: 16px;
+  width: auto;
+  max-width: 82px;
   object-fit: contain;
 }
 

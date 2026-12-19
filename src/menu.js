@@ -469,7 +469,7 @@ export class Menu {
         '<div class="stack developerCredits">' +
         '<div class="developerBrand">' +
         '<div class="developerTitle">VÉLORA</div>' +
-        '<div class="developerPublisher">A LAXON RELEASE</div>' +
+        '<div class="developerPublisher">A LAXON DRIVING EXPERIENCE</div>' +
         "</div>" +
         '<div class="developerDivider"></div>' +
         '<div class="developerCredit">' +

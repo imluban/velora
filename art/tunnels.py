@@ -1,4 +1,4 @@
-"""STRADA | Gallerie del Passo Sera
+"""VÉLORA | Gallerie del Passo Sera
 The ten surveyed road tunnels. All artwork and meshes originate here.
 
 From the game root, after installing the project's dependencies:
@@ -1562,7 +1562,7 @@ def build():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.preferences.filepaths.save_version=0
     scene=bpy.context.scene
-    scene.name='STRADA • Gallerie del Passo Sera'
+    scene.name='VÉLORA • Gallerie del Passo Sera'
     scene.unit_settings.system='METRIC'
     scene.render.threads_mode='FIXED'
     scene.render.threads=2

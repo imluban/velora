@@ -1,4 +1,4 @@
-// STRADA · Passo Sera   /   Tre motori
+// VÉLORA · Passo Sera   /   Tre motori
 // The same Drive controller, suspension, collisions and road as the game.
 // No camera paths or controller inputs are installed in the playable build.
 import {Drive,TICK} from '../src/drive.js'

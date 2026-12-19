@@ -11,7 +11,7 @@ play/
 references/
 sites/
 media/*
-!media/Strada.png
+!media/Velora.png
 .env
 .env.*
 .DS_Store
@@ -22,4 +22,4 @@ Thumbs.db
 *.mkv
 *.wav
 *.tar
-STRADA-Privat.html
+VELORA-Privat.html

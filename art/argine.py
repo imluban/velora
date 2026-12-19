@@ -1,4 +1,4 @@
-"""Argine • bank habitats for the lower treeline in Strada.
+"""Argine • bank habitats for the lower treeline in VÉLORA.
 Geometry only. In each specimen X runs uphill, Y along the ledge, Z out
 of the rock. Sockets on a stem let the whole blade bend to the local
 ground in the game. Run Blender with --factory-startup --threads 1.

@@ -25,7 +25,7 @@ try{
     if(m.type()==='warning')result.warnings.push(m.text().slice(0,360))
   })
   page.on('pageerror',m=>{result.errors.push(String(m));console.error(String(m).slice(0,240))})
-  const url=pathToFileURL(path.resolve(process.env.CANDIDATE?'temp/candidate/Strada.html':'play/Strada.html'))
+  const url=pathToFileURL(path.resolve(process.env.CANDIDATE?'temp/candidate/Velora.html':'play/Velora.html'))
   url.searchParams.set('diagnostics','1')
   if(process.env.GL_CHECK){
     await page.addInitScript(()=>{
@@ -50,18 +50,18 @@ try{
   if(process.env.TRACE_BOOT){
     result.trace=[]
     page.on('console',m=>{
-      if(!m.text().startsWith('strada-timing '))return
+      if(!m.text().startsWith('velora-timing '))return
       result.trace.push(JSON.parse(m.text().slice(14)))
     })
     await page.addInitScript(()=>{
-      window.__stradaBootTrace=(...args)=>console.debug('strada-timing '+JSON.stringify([Math.round(performance.now()),...args]))
-      document.addEventListener('DOMContentLoaded',()=>window.__stradaBootTrace('document'))
+      window.__veloraBootTrace=(...args)=>console.debug('velora-timing '+JSON.stringify([Math.round(performance.now()),...args]))
+      document.addEventListener('DOMContentLoaded',()=>window.__veloraBootTrace('document'))
       const listener=new MutationObserver(()=>{
         if(document.querySelector('#loadMessage')){
           listener.disconnect()
           const label=document.getElementById('loadMessage')
-          new MutationObserver(()=>window.__stradaBootTrace('phase',label.textContent)).observe(label,{childList:true})
-          window.__stradaBootTrace('phase',label.textContent)
+          new MutationObserver(()=>window.__veloraBootTrace('phase',label.textContent)).observe(label,{childList:true})
+          window.__veloraBootTrace('phase',label.textContent)
         }
       })
       listener.observe(document,{subtree:true,childList:true})
@@ -73,7 +73,7 @@ try{
   Object.assign(result,await page.evaluate(()=>{
     const gl=game.r.getContext(),info=gl.getExtension('WEBGL_debug_renderer_info')
     app.saving=true
-    return {gpu:info?gl.getParameter(info.UNMASKED_RENDERER_WEBGL):'Unknown',startup:Math.round(performance.now()),files:Object.keys(window.__stradaFiles).length,
+    return {gpu:info?gl.getParameter(info.UNMASKED_RENDERER_WEBGL):'Unknown',startup:Math.round(performance.now()),files:Object.keys(window.__veloraFiles).length,
       deformationWorker:!!game.crashes?.jobs?.worker, programs:game.r.info.programs.length}
   }))
   if(process.env.GL_CHECK){
@@ -285,7 +285,7 @@ try{
     await download.saveAs(png)
     const data=await readFile(png)
     assert.equal(data.readUint32BE(0),0x89504e47)
-    assert.match(download.suggestedFilename(),/^Strada - Lago di Sera - \d+\.png$/i)
+    assert.match(download.suggestedFilename(),/^Velora - Lago di Sera - \d+\.png$/i)
     result.export=[data.readUInt32BE(16),data.readUInt32BE(20),data.length]
     assert(result.export[0]*result.export[1]>=2070000)
     console.log('Saved',result.export)

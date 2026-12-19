@@ -12,7 +12,7 @@ export const plates=[
   [4,'Verona Corsa 6S','Passo delle Aquile',.57],
   [9,'Verona Falco R','Passo delle Aquile',.51]
 ]
-const key='strada-passo-sera-plates'
+const key='velora-passo-sera-plates'
 export function showPlates(loader){
   const frames=loader.querySelectorAll('.plate')
   const note=loader.querySelector('.photoNote')
