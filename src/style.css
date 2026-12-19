@@ -140,8 +140,10 @@ svg {
   align-items: flex-start;
 }
 .brand {
-  display: inline-flex;
-  color: #fafaf7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
 }
 .brand svg {
   height: 0.88em;
@@ -1920,19 +1922,27 @@ kbd {
   margin-top: clamp(30px, 6vh, 60px);
 }
 
+.brand-name {
+  font-size: clamp(42px, 7vw, 68px);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1;
+}
+
 .brand-by {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: 6px;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  opacity: 0.75;
 }
 
 .laxon-logo {
-  display: block;
-  width: 76px;
-  height: 24px;
+  width: 52px;
+  height: 16px;
   object-fit: contain;
-  object-position: center;
 }
 
 .laxon-logo-fallback {
