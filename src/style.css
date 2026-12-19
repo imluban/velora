@@ -1963,6 +1963,8 @@ kbd {
   width: auto;
   max-width: 82px;
   object-fit: contain;
+  position: relative;
+  top: -2px;
 }
 
 .laxon-logo-fallback {
