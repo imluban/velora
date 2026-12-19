@@ -468,8 +468,8 @@ export class Menu {
       body =
         '<div class="stack developerCredits">' +
         '<div class="developerBrand">' +
-        '<div class="developerTitle">VÉLORA</div>' +
-        '<div class="developerPublisher">A LAXON RELEASE</div>' +
+        '<div class="developerTitle"><img src="/brand/velora-logo.webp" alt="VÉLORA"></div>' +
+        '<div class="developerPublisher">A LAXON DRIVING EXPERIENCE</div>' +
         "</div>" +
         '<div class="developerDivider"></div>' +
         '<div class="developerCredit">' +

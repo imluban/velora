@@ -1,4 +1,4 @@
-"""Strada • Cronometro. Metric course hardware, Y up the road, Z vertical.
+"""VÉLORA • Cronometro. Metric course hardware, Y up the road, Z vertical.
 Run with Blender in single-threaded background mode, no scene rendering.
 The two collection offsets are only for inspection. Export reads the actual
 mesh elements, vertex colours and lamp circuit assignments from Blender.

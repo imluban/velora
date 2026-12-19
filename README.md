@@ -1,19 +1,19 @@
 # VÉLORA — A LAXON driving experience
 
-Rebranded project by **LAXON**. In-game Developer credits: **Luban Noor — Creator & Developer**.
+Rebranded project by **LAXON**. In-game Developer credits: **Luban Noor — Game design & development**.
 
-This project builds on the STRADA source and assets. Original author credits, third-party licenses, and notices are retained in this repository; see `LICENSE`, `THREE-LICENSE.md`, and `QR-LICENSE.txt` before redistributing.
+This project builds on the STRADA source and assets. Original author credits, third-party licenses, and notices are retained in this repository; see `LICENSE`, `THREE-LICENSE.txt`, and `QR-LICENSE.txt` before redistributing.
 
 
 **[Play VÉLORA in your browser](https://velora-laxon.vercel.app/)** · [Quick start](#development) · [Film notes](FILMS.md) · [MIT license](LICENSE)
 
-[![Verona Corsa 6S driving through the forest in Strada](media/Strada.png)](https://velora-laxon.vercel.app/)
+[![Verona Corsa 6S driving through the forest in VÉLORA](media/Velora.png)](https://velora-laxon.vercel.app/)
 
 One continuous mountain road, 24 km (14.9 mi) from Lago di Sera to the lighthouse at Punta Stella. You can explore at your own pace, run a timed point-to-point drive with a ghost, or race five other cars. The solo game runs locally in the browser. The AI drivers use the same driving simulation. The online edition also has an invitation-only [private drive](#private-drive) for two people.
 
 ## First drive
 
-Open the link above or double-click `play/Strada.html` in the offline edition. A current desktop browser with WebGL 2, graphics acceleration and gzip decompression is recommended. The first launch loads the landscape and compiles shaders. The gallery of nine in-game photographs closes as soon as the first frame is ready.
+Open the link above or double-click `play/Velora.html` in the offline edition. A current desktop browser with WebGL 2, graphics acceleration and gzip decompression is recommended. The first launch loads the landscape and compiles shaders. The gallery of nine in-game photographs closes as soon as the first frame is ready.
 
 Press **W** to set off. Browser audio starts with an input. Press **Esc** for **Change car**, **Route**, **Photo mode**, **Controls**, **Settings**, **Road race** and **Time trial**. Race and trial rules limit some actions after launch.
 
@@ -129,7 +129,7 @@ node tools/check-duo.mjs --same --code --retina --reload-host --impact
 node tools/check-duo.mjs --relay --reload --impact
 ```
 
-For a separate deployment, serve `dist/` and the Worker in `server/index.js` from the same HTTPS origin. Bind the asset service as `ASSETS` and a D1 database as `DB`. Apply `server/drizzle/0000_private_drive.sql` once. Generate your own private launcher with `node tools/host-access.mjs https://your-site.example`. The command creates `STRADA-Privat.html` in your home directory and prints the digest for the server secret `STRADA_HOST_SHA256`. Keep the launcher outside the repository and deployment. Changing that secret invalidates the old host pass. Existing sessions keep their own seat credentials until closed or expired.
+For a separate deployment, serve `dist/` and the Worker in `server/index.js` from the same HTTPS origin. Bind the asset service as `ASSETS` and a D1 database as `DB`. Apply `server/drizzle/0000_private_drive.sql` once. Generate your own private launcher with `node tools/host-access.mjs https://your-site.example`. The command creates `VELORA-Privat.html` in your home directory and prints the digest for the server secret `VELORA_HOST_SHA256`. Keep the launcher outside the repository and deployment. Changing that secret invalidates the old host pass. Existing sessions keep their own seat credentials until closed or expired.
 
 The shipped Sites deployment uses the same content with an additional lossless geometry packing step. `tools/site-static.mjs` expects a separately initialized Sites checkout. `tools/check-site.mjs` verifies unpacked model and asset hashes against `dist/`. A standard static web server can use the regular `dist/` output directly.
 

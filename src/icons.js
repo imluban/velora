@@ -56,7 +56,7 @@ export const icon = (name, size = 22) =>
   "</svg>";
 export const brand = `
   <div class="brand">
-    <span class="brand-name">VÉLORA</span>
+    <img class="brand-logo" src="/brand/velora-logo.webp" alt="VÉLORA">
     <div class="brand-by">
       <span>BY</span>
       <img

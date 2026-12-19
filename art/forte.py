@@ -1,4 +1,4 @@
-"""STRADA • Rocca dell'Airone
+"""VÉLORA • Rocca dell'Airone
 
 An island fortress for the north shore of Lago di Sera. All dimensions in
 metres. Model X is east, Y is north, Z is height above the waterline.

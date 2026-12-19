@@ -1,4 +1,4 @@
-"""STRADA / Belvedere di Punta Stella.
+"""VÉLORA / Belvedere di Punta Stella.
 
 This file draws the atlas, builds and saves the editable Blender scene, and
 packs its evaluated meshes for WebGL. All distances are metres. Local +Y is the

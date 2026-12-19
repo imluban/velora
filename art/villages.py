@@ -1,4 +1,4 @@
-"""STRADA / case di lago — handmade architectural kit and streetside props.
+"""VÉLORA / case di lago — handmade architectural kit and streetside props.
 
 Build the procedural tile atlas first, then model in Blender:
     python art/villages.py --atlas

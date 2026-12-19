@@ -11,8 +11,8 @@ import { sections, stageAt, STAGE, LENGTH, clamp } from "./route.js";
 import { lineup } from "./motor.js";
 import { icon } from "./icons.js";
 
-const hostStore = "strada-host-v1",
-  roomStore = "strada-drive-v1";
+const hostStore = "velora-host-v1",
+  roomStore = "velora-drive-v1";
 const $ = (id) => document.getElementById(id);
 const errors = {
   request: "Check the invitation code and try again.",
