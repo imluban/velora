@@ -4,11 +4,10 @@ Rebranded project by **LAXON**. In-game Developer credits: **Luban Noor — Crea
 
 This project builds on the STRADA source and assets. Original author credits, third-party licenses, and notices are retained in this repository; see `LICENSE`, `THREE-LICENSE.md`, and `QR-LICENSE.txt` before redistributing.
 
-# STRADA · Passo Sera
 
-**[Play Strada in your browser](https://strada-passo-sera.lexn8.chatgpt.site/)** · [Quick start](#development) · [Film notes](FILMS.md) · [MIT license](LICENSE)
+**[Play VÉLORA in your browser](https://velora-laxon.vercel.app/)** · [Quick start](#development) · [Film notes](FILMS.md) · [MIT license](LICENSE)
 
-[![Verona Corsa 6S driving through the forest in Strada](media/Strada.png)](https://strada-passo-sera.lexn8.chatgpt.site/)
+[![Verona Corsa 6S driving through the forest in Strada](media/Strada.png)](https://velora-laxon.vercel.app/)
 
 One continuous mountain road, 24 km (14.9 mi) from Lago di Sera to the lighthouse at Punta Stella. You can explore at your own pace, run a timed point-to-point drive with a ghost, or race five other cars. The solo game runs locally in the browser. The AI drivers use the same driving simulation. The online edition also has an invitation-only [private drive](#private-drive) for two people.
 
