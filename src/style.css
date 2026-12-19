@@ -1919,3 +1919,25 @@ kbd {
 .developerFooter {
   margin-top: clamp(30px, 6vh, 60px);
 }
+
+.brand-by {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.laxon-logo {
+  display: block;
+  width: 76px;
+  height: 24px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.laxon-logo-fallback {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+}

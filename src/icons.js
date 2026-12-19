@@ -59,7 +59,12 @@ export const brand = `
     <span class="brand-name">VÉLORA</span>
     <div class="brand-by">
       <span>BY</span>
-      <img src="/brand/laxon-logo.webp" alt="LAXON">
+      <img
+        class="laxon-logo"
+        src="/brand/laxon-logo.webp"
+        alt="LAXON"
+        onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'laxon-logo-fallback',textContent:'LAXON'}))"
+      >
     </div>
   </div>
 `;
