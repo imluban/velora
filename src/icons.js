@@ -53,4 +53,12 @@ export const icon = (name, size = 22) =>
   '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
   paths[name] +
   "</svg>";
-export const brand = `<div class="brand"><span class="brand-name">VÉLORA</span><span class="brand-by">BY <img src="/brand/laxon-logo.webp" alt="LAXON"></span></div>`;
+export const brand = `
+  <div class="brand">
+    <span class="brand-name">VÉLORA</span>
+    <div class="brand-by">
+      <span>BY</span>
+      <img src="/brand/laxon-logo.webp" alt="LAXON">
+    </div>
+  </div>
+`;
