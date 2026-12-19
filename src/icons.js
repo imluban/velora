@@ -9,7 +9,8 @@ const paths = {
   duoShare: '<path d="M12 14V3m-4 4 4-4 4 4M7 10H4v11h16V10h-3"/>',
   chequers:
     '<path d="M4 21V4h16v11H4"/><path d="M4 4h4v3.7H4zm8 0h4v3.7h-4zM8 7.7h4v3.6H8zm8 0h4v3.6h-4zM4 11.3h4V15H4zm8 0h4V15h-4z" fill="currentColor" stroke="none"/>',
-  info: '<circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-8h.1"/>',
+  creator:
+    '<circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/>',
   flag: '<path d="M5 21V4m0 1c5-5 9 4 15-1v11c-6 4-10-4-15 1"/>',
   arrow: '<path d="m9 6 6 6-6 6"/>',
   left: '<path d="m15 6-6 6 6 6"/>',

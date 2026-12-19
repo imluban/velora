@@ -413,7 +413,7 @@ export class Menu {
         row("photo", "Photo mode", "photo") +
         row("settings", "Settings", "tune") +
         row("controls", "Controls", "controls") +
-        row("developer", "Developer", "info") +
+        row("developer", "Developer", "creator") +
         row("restart", "Restart", "restart") +
         "</nav>";
       if (s.pair) {
@@ -473,12 +473,12 @@ export class Menu {
         "</div>" +
         '<div class="developerDivider"></div>' +
         '<div class="developerCredit">' +
-        '<div class="kicker">CREATED BY</div>' +
+        '<div class="kicker">MADE BY</div>' +
         "<h2>Luban Noor</h2>" +
-        '<p class="dim">Creator · Developer</p>' +
+        '<p class="dim">Game design &amp; development</p>' +
         "</div>" +
         '<div class="developerFooter">' +
-        "<p>A world shaped by the road ahead.</p>" +
+        "<p>Built for the love of driving.</p>" +
         '<p class="dim">VÉLORA © LAXON</p>' +
         "</div>" +
         "</div>";
