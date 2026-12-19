@@ -1931,7 +1931,7 @@ kbd {
 
 .brand-name {
   font-size: clamp(32px, 5vw, 48px);
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.12em;
   line-height: 1;
 }
