@@ -1,9 +1,8 @@
 # VÉLORA — A LAXON driving experience
 
-Rebranded project by **LAXON**. In-game Developer credits: **Luban Noor — Game design & development**.
+A game by **LAXON**. Created and developed by **Luban Noor**.
 
-This project builds on the STRADA source and assets. Original author credits, third-party licenses, and notices are retained in this repository; see `LICENSE`, `THREE-LICENSE.txt`, and `QR-LICENSE.txt` before redistributing.
-
+Third-party licenses and notices are retained in this repository; see `LICENSE`, `THREE-LICENSE.txt`, and `QR-LICENSE.txt` before redistributing.
 
 **[Play VÉLORA in your browser](https://velora-laxon.vercel.app/)** · [Quick start](#development) · [Film notes](FILMS.md) · [MIT license](LICENSE)
 
@@ -17,21 +16,21 @@ Open the link above or double-click `play/Velora.html` in the offline edition. A
 
 Press **W** to set off. Browser audio starts with an input. Press **Esc** for **Change car**, **Route**, **Photo mode**, **Controls**, **Settings**, **Road race** and **Time trial**. Race and trial rules limit some actions after launch.
 
-| Key | Action |
-| --- | --- |
-| W / ↑ | Accelerate |
-| S / ↓ | Brake and reverse |
-| A D / ← → | Steer |
-| Space | Handbrake |
-| Z / X | Shift down / up with Paddles selected |
-| C | Cycle chase, wide, hood, bumper and driver views |
-| Q / E / B | Look left, right or behind |
-| R | Recover and repair |
-| V | Engage or disengage cruise in free drive |
-| M / N | Toggle sound / change music |
-| H / F | Toggle instruments / fullscreen |
-| P | Open or close Photo mode |
-| Esc | Pause or go back |
+| Key       | Action                                           |
+| --------- | ------------------------------------------------ |
+| W / ↑     | Accelerate                                       |
+| S / ↓     | Brake and reverse                                |
+| A D / ← → | Steer                                            |
+| Space     | Handbrake                                        |
+| Z / X     | Shift down / up with Paddles selected            |
+| C         | Cycle chase, wide, hood, bumper and driver views |
+| Q / E / B | Look left, right or behind                       |
+| R         | Recover and repair                               |
+| V         | Engage or disengage cruise in free drive         |
+| M / N     | Toggle sound / change music                      |
+| H / F     | Toggle instruments / fullscreen                  |
+| P         | Open or close Photo mode                         |
+| Esc       | Pause or go back                                 |
 
 A standard gamepad uses the left stick for steering, triggers for braking and acceleration, the right stick for looking around, the bottom face button for the handbrake and the top face button for the camera. The two bumpers shift gears with Paddles enabled. On a touch screen, drag the steering wheel horizontally while pressing the accelerator with the other thumb. You can slide from the accelerator onto the brake without lifting. **Settings → Touch** switches between thumb steering and two buttons, swaps the pedal side and adjusts steering travel, size and visibility. Landscape orientation leaves more room for the road.
 
@@ -54,24 +53,24 @@ The service stores one room record with hashed credentials, connection times, th
 
 ### Garage
 
-| Verona | Engine | Character |
-| --- | --- | --- |
-| Corsa 6S | Twin-turbo flat six | Broad torque and a traditional analogue cluster |
-| Falco R | Naturally aspirated V10 | Fast shifts, high revs and a digital race instrument |
-| Strale 82 | Turbocharged V6 | Light, rear-led handling and mechanical instruments |
+| Verona    | Engine                  | Character                                            |
+| --------- | ----------------------- | ---------------------------------------------------- |
+| Corsa 6S  | Twin-turbo flat six     | Broad torque and a traditional analogue cluster      |
+| Falco R   | Naturally aspirated V10 | Fast shifts, high revs and a digital race instrument |
+| Strale 82 | Turbocharged V6         | Light, rear-led handling and mechanical instruments  |
 
 Paint, wheels and trim are saved per car. New profiles start in mph. Use **Settings → View → Speed & distance** for km/h. The game stores preferences, previous times and a free-drive bookmark in the current browser profile. The public site and the local file can have different saves.
 
 ### Route
 
-| Distance | Region | Look for |
-| --- | --- | --- |
-| 0 km | Lago di Sera | Lake road, long viaducts and the island fortress |
-| 4 km | Bosco Verde | Waterfall, woodland creek and rock shelters |
-| 8 km | San Luca | Harbour, footbridge and villages |
-| 12 km | Val di Rocca | Upper valley, tunnels and the high bridge |
-| 16 km | Passo delle Aquile | Cable cars and the observatory |
-| 20 km | Costa d’Oro | Clifftop villages and the sunset run to Punta Stella |
+| Distance | Region             | Look for                                             |
+| -------- | ------------------ | ---------------------------------------------------- |
+| 0 km     | Lago di Sera       | Lake road, long viaducts and the island fortress     |
+| 4 km     | Bosco Verde        | Waterfall, woodland creek and rock shelters          |
+| 8 km     | San Luca           | Harbour, footbridge and villages                     |
+| 12 km    | Val di Rocca       | Upper valley, tunnels and the high bridge            |
+| 16 km    | Passo delle Aquile | Cable cars and the observatory                       |
+| 20 km    | Costa d’Oro        | Clifftop villages and the sunset run to Punta Stella |
 
 The route menu lets you revisit locations. A clean time trial starts at the beginning. Hits and recovery cost time. In free drive, press **R** or tap the repair warning to recover. Each tyre has its own pressure, tread heat, abrasion and fatigue. A wheel-arch strike can rupture a tyre immediately. A smaller cut can start a leak and eventually tear the sidewall under load. A damaged tyre changes rolling resistance, grip and steering. The warning shows which wheel failed. Body panels, lights, glass and barriers react to contact. Damage is an approximation for real-time play.
 
