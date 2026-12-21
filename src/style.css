@@ -167,18 +167,36 @@ svg {
 }
 /* "BY LAXON" under the logo on the loading screen */
 #load .loadBy {
-  font-size: clamp(11px, min(1.2vw, 2vh), 26px);
-  margin: 0.9em 0 0 0.35em;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
   gap: 0.7em;
-  opacity: 0.85;
+  font-size: clamp(14px, 1.8vw, 20px);
+  letter-spacing: 0.18em;
+  opacity: 0.75;
+  padding-left: 0.6em;
+  margin: 0.9em 0 0 0.35em;
 }
+
+#load .loadBy span {
+  position: relative;
+  top: 2px;
+}
+
 #load .loadBy .laxon-logo {
   height: 1.45em;
+  width: auto;
   max-width: none;
-  top: 0.07em;
+  object-fit: contain;
+  position: relative;
+  top: -0.2px;
 }
+
 #load .loadBy .laxon-logo-fallback {
-  font-size: 1.3em;
+  font-size: 1.4em;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--gold);
 }
 #load .routeName {
   letter-spacing: 0.427em;
