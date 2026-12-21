@@ -1977,7 +1977,7 @@ kbd {
   max-width: 82px;
   object-fit: contain;
   position: relative;
-  top: 0.1px; /* negative = up */
+  top: 0px; /* negative = up */
 }
 
 .laxon-logo-fallback {
