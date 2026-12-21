@@ -1972,12 +1972,12 @@ kbd {
 }
 
 .laxon-logo {
-  height: 18px; /* lower = smaller */
+  height: 20px; /* lower = smaller */
   width: auto;
   max-width: 82px;
   object-fit: contain;
   position: relative;
-  top: 0px; /* negative = up */
+  top: 0.2px; /* negative = up */
 }
 
 .laxon-logo-fallback {
