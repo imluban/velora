@@ -166,49 +166,47 @@ svg {
   height: auto;
 }
 /* "BY LAXON" aligned directly beneath the VÉLORA logo */
+/* Loading screen BY LAXON baseline + positioning */
 #load .loadBy {
   display: flex;
-  align-items: center;
-  justify-content: center;
+  align-items: baseline;
+  justify-content: flex-start;
   gap: 0.55em;
-  width: 100%;
-  box-sizing: border-box;
+  width: auto;
   font-size: clamp(14px, 1.8vw, 20px);
   letter-spacing: 0.18em;
   opacity: 0.75;
   padding: 0;
-  margin: 0.9em 0 0;
-  transform: translateX(-0.15em);
+  margin: 0.9em 0 0 0.15em;
+  transform: none;
+  line-height: 1;
 }
 
-#load .loadBy span {
-  display: inline-flex;
-  align-items: center;
-  position: relative;
-  top: 0;
+#load .loadBy > span {
+  display: inline;
+  position: static;
   line-height: 1;
 }
 
 #load .loadBy .laxon-logo {
   display: block;
-  height: 1.35em;
+  height: 1em;
   width: auto;
   max-width: none;
   object-fit: contain;
   position: relative;
-  top: 2px;
+  top: 0.04em;
 }
 
 #load .loadBy .laxon-logo-fallback {
-  display: inline-flex;
-  align-items: center;
-  font-size: 1.4em;
+  display: inline;
+  font-size: 1.2em;
   font-weight: 800;
   letter-spacing: 0.18em;
   color: var(--gold);
   line-height: 1;
   position: relative;
-  top: 2px;
+  top: 0;
 }
 
 #load .routeName {
