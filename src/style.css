@@ -165,17 +165,19 @@ svg {
   width: 100%;
   height: auto;
 }
-/* "BY LAXON" under the logo on the loading screen */
+/* "BY LAXON" aligned directly beneath the VÉLORA logo */
 #load .loadBy {
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  gap: 0.7em;
+  gap: 0.55em;
+  width: 100%;
+  box-sizing: border-box;
   font-size: clamp(14px, 1.8vw, 20px);
   letter-spacing: 0.18em;
   opacity: 0.75;
-  padding-left: 0.6em;
-  margin: 0.9em 0 0 0.35em;
+  padding: 0;
+  margin: 0.9em 0 0;
 }
 
 #load .loadBy span {
