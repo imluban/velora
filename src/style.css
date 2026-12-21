@@ -1972,7 +1972,7 @@ kbd {
 }
 
 .laxon-logo {
-  height: 40px; /* lower = smaller */
+  height: 20px; /* lower = smaller */
   width: auto;
   max-width: 82px;
   object-fit: contain;
