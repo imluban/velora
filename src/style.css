@@ -182,9 +182,11 @@ svg {
   line-height: 1;
 }
 
-#load .loadBy > span {
-  display: inline;
-  position: static;
+#load .loadBy span {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  top: -2px;
   line-height: 1;
 }
 
