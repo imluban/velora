@@ -175,7 +175,7 @@ svg {
 #load .loadBy .laxon-logo {
   height: 1.45em;
   max-width: none;
-  top: 0em;
+  top: 0.1em;
 }
 #load .loadBy .laxon-logo-fallback {
   font-size: 1.3em;
