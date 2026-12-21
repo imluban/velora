@@ -178,29 +178,39 @@ svg {
   opacity: 0.75;
   padding: 0;
   margin: 0.9em 0 0;
-  transform: translateX(0.1em);
+  transform: translateX(-0.15em);
 }
 
 #load .loadBy span {
+  display: inline-flex;
+  align-items: center;
   position: relative;
-  top: 2px;
+  top: 0;
+  line-height: 1;
 }
 
 #load .loadBy .laxon-logo {
-  height: 1.45em;
+  display: block;
+  height: 1.35em;
   width: auto;
   max-width: none;
   object-fit: contain;
   position: relative;
-  top: -0.2px;
+  top: 2px;
 }
 
 #load .loadBy .laxon-logo-fallback {
+  display: inline-flex;
+  align-items: center;
   font-size: 1.4em;
   font-weight: 800;
   letter-spacing: 0.18em;
   color: var(--gold);
+  line-height: 1;
+  position: relative;
+  top: 2px;
 }
+
 #load .routeName {
   letter-spacing: 0.427em;
   text-transform: uppercase;
