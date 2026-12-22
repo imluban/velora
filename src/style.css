@@ -149,8 +149,11 @@ svg {
   height: 0.88em;
   width: auto;
 }
+#load {
+  --logo: clamp(188px, min(22.5vw, 39vh), 525px);
+}
 #load .brand {
-  width: clamp(188px, min(22.5vw, 39vh), 525px);
+  width: var(--logo);
 }
 #load .brand svg {
   width: 100%;
@@ -165,60 +168,27 @@ svg {
   width: 100%;
   height: auto;
 }
-/* "BY LAXON" aligned directly beneath the VÉLORA logo */
-/* Loading screen BY LAXON baseline + positioning */
+/* "BY LAXON" under the logo on the loading screen: same look as the menu panel.
+   Every size is a fraction of the logo width (--logo), so it scales identically
+   on desktop and mobile. */
 #load .loadBy {
-  display: flex;
-  align-items: baseline;
-  justify-content: flex-start;
-  gap: 0.55em;
-  width: auto;
-  font-size: clamp(14px, 1.8vw, 20px);
-  letter-spacing: 0.18em;
+  font-size: calc(var(--logo) * 0.046);
+  margin: calc(var(--logo) * 0.067) 0 0 calc(var(--logo) * 0.008);
+  gap: calc(var(--logo) * 0.026);
+  padding-left: 0;
   opacity: 0.75;
-  padding: 0;
-  margin: 0.9em 0 0 0.15em;
-  transform: none;
-  line-height: 1;
 }
-
-#load .loadBy span {
-  display: inline-flex;
-  align-items: center;
-  position: relative;
-  top: -7px;
-  line-height: 1;
-}
-
-#load .loadBy .laxon-logo {
-  display: block;
-  height: 1.5em;
-  width: auto;
-  max-width: none;
-  object-fit: contain;
-  position: relative;
-  top: 0.04em;
-}
-
-#load .loadBy .laxon-logo-fallback {
-  display: inline;
-  font-size: 1.2em;
-  font-weight: 800;
-  letter-spacing: 0.18em;
-  color: var(--gold);
-  line-height: 1;
-  position: relative;
+#load .loadBy > span:first-child {
   top: 0;
 }
-
-#load .routeName {
-  letter-spacing: 0.427em;
-  text-transform: uppercase;
-  font-size: clamp(10px, min(0.93vw, 1.56vh), 21px);
-  font-weight: 500;
-  margin: 0.8em 0 0 0.11em;
-  color: #eeeeea;
-  line-height: 1;
+#load .loadBy .laxon-logo {
+  width: calc(var(--logo) * 0.32);
+  height: auto;
+  max-width: none;
+  top: calc(var(--logo) * -0.008);
+}
+#load .loadBy .laxon-logo-fallback {
+  font-size: 1.3em;
 }
 .photoNote {
   right: var(--margin);
@@ -356,8 +326,8 @@ svg {
   .loadMeter {
     width: 100%;
   }
-  #load .brand {
-    width: 53vw;
+  #load {
+    --logo: 53vw;
   }
   #plateName {
     font-size: 21px;
@@ -367,11 +337,8 @@ svg {
   }
 }
 @media (max-height: 500px) {
-  #load .brand {
-    width: clamp(119px, 26vw, 190px);
-  }
-  #load .loadBy {
-    font-size: 9px;
+  #load {
+    --logo: clamp(119px, 26vw, 190px);
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -2012,18 +1979,18 @@ kbd {
   padding-left: 6px;
 }
 
-.brand-by span {
+.brand-by > span:first-child {
   position: relative;
-  top: 2px; /* higher = further down */
+  top: 2px; /* BY only; higher = further down */
 }
 
 .laxon-logo {
-  height: 20px; /* lower = smaller */
+  height: 12px; /* lower = smaller */
   width: auto;
   max-width: 82px;
   object-fit: contain;
   position: relative;
-  top: -0.2px; /* negative = up */
+  top: -2px; /* negative = up */
 }
 
 .laxon-logo-fallback {
