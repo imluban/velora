@@ -151,6 +151,7 @@ svg {
 }
 #load {
   --logo: clamp(188px, min(22.5vw, 39vh), 525px);
+  --bw: var(--logo);
 }
 #load .brand {
   width: var(--logo);
@@ -167,28 +168,6 @@ svg {
   display: block;
   width: 100%;
   height: auto;
-}
-/* "BY LAXON" under the logo on the loading screen: same look as the menu panel.
-   Every size is a fraction of the logo width (--logo), so it scales identically
-   on desktop and mobile. */
-#load .loadBy {
-  font-size: calc(var(--logo) * 0.046);
-  margin: calc(var(--logo) * 0.067) 0 0 calc(var(--logo) * 0.008);
-  gap: calc(var(--logo) * 0.026);
-  padding-left: 0;
-  opacity: 0.75;
-}
-#load .loadBy > span:first-child {
-  top: 0;
-}
-#load .loadBy .laxon-logo {
-  width: calc(var(--logo) * 0.32);
-  height: auto;
-  max-width: none;
-  top: calc(var(--logo) * -0.008);
-}
-#load .loadBy .laxon-logo-fallback {
-  font-size: 1.3em;
 }
 .photoNote {
   right: var(--margin);
@@ -922,8 +901,11 @@ kbd {
   position: relative;
 }
 .panel .brand {
+  --bw: clamp(120px, min(13.5vw, 25vh), 260px);
   font-size: clamp(19px, 1.67vw, 41px);
   margin: 0 0 min(8.15vh, 6vw);
+  align-items: flex-start;
+  gap: 0;
 }
 .panel h1 {
   font-size: clamp(34px, min(4.29vw, 8.35vh), 116px);
@@ -1433,6 +1415,7 @@ kbd {
   }
   .panel .brand,
   .wide .panel .brand {
+    --bw: clamp(100px, 24vh, 140px);
     font-size: 18px;
     margin-bottom: 4vh;
   }
@@ -1821,6 +1804,7 @@ kbd {
     pointer-events: none;
   }
   :is(.garage, .workshop) .panel .brand {
+    --bw: clamp(112px, 32vw, 150px);
     position: absolute;
     top: 23px;
     left: 6.5vw;
@@ -1950,52 +1934,73 @@ kbd {
   margin-top: clamp(30px, 6vh, 60px);
 }
 
-.panel .brand {
-  align-items: flex-start;
-  gap: 6px;
-}
-
-.brand-name {
-  font-size: clamp(32px, 5vw, 48px);
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  line-height: 1;
-}
-
-.brand-logo {
+/* ---------------------------------------------------------------------------
+   VÉLORA logo + "Powered by LAXON" lockup (loading screen and menu panel).
+   Everything is a fraction of --bw (the VÉLORA logo's visible width), so both
+   places have identical proportions. Both logo images are trimmed to their
+   ink (no transparent padding), which is what makes the edges line up exactly.
+   --------------------------------------------------------------------------- */
+.brand-logo,
+.veloraBrand img {
   display: block;
-  height: clamp(24px, 3.4vw, 38px);
-  width: auto;
+  width: var(--bw);
+  height: auto;
 }
 
 .brand-by {
+  --by: max(9px, calc(var(--bw) * 0.042)); /* "Powered by" size */
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  gap: 6px;
-  font-size: 9px;
-  letter-spacing: 0.18em;
-  opacity: 0.75;
-  padding-left: 6px;
+  gap: calc(var(--bw) * 0.035); /* text to LAXON */
+  margin: calc(var(--bw) * 0.08) 0 0; /* VÉLORA logo to this row */
+  padding: 0;
+  font-size: var(--by);
+  line-height: 1;
+  letter-spacing: 0.06em;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0.8;
 }
 
-.brand-by > span:first-child {
+.brand-by .by {
   position: relative;
-  top: 2px; /* BY only; higher = further down */
+  top: 0.03em; /* + moves the text down, - up (centres it on the LAXON logo) */
+  left: -0.07em; /* + moves the text right, - left (the "P" starts exactly under the V) */
+}
+/* Browsers that can trim the text box to its cap height centre it exactly,
+   whatever font is used; the small top offset above is only a fallback. */
+@supports (text-box: trim-both cap alphabetic) {
+  .brand-by .by {
+    text-box: trim-both cap alphabetic;
+    top: 0;
+  }
 }
 
 .laxon-logo {
-  height: 12px; /* lower = smaller */
-  width: auto;
-  max-width: 82px;
-  object-fit: contain;
-  position: relative;
-  top: -2px; /* negative = up */
+  display: block;
+  flex-shrink: 0;
+  width: calc(var(--bw) * 0.32); /* LAXON width as a share of the VÉLORA logo */
+  height: auto;
+  max-width: none;
 }
 
 .laxon-logo-fallback {
-  font-size: 14px;
+  font-size: calc(var(--by) * 1.5);
   font-weight: 800;
   letter-spacing: 0.18em;
   color: var(--gold);
+}
+
+/* Mobile: slightly bigger LAXON and a wider gap, because the logo itself is smaller */
+@media (max-width: 700px) {
+  .panel .brand {
+    --bw: clamp(128px, 38vw, 170px);
+  }
+  .brand-by {
+    gap: calc(var(--bw) * 0.045);
+  }
+  .laxon-logo {
+    width: calc(var(--bw) * 0.36);
+  }
 }

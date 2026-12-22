@@ -58,7 +58,7 @@ export const brand = `
   <div class="brand">
     <img class="brand-logo" src="/brand/velora-logo.webp" alt="VÉLORA">
     <div class="brand-by">
-      <span>BY</span>
+      <span class="by">Powered by</span>
       <img
         class="laxon-logo"
         src="/brand/laxon-logo.webp"
